@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farwa Jahangir | Software Engineer — Web &amp; Mobile App Developer</title>
+  <meta name="description" content="Portfolio of Farwa Jahangir, Software Engineer and BS Software Engineering student at BZU Multan specializing in responsive web development and mobile application development." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#0F172A]/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-2.5 text-lg font-bold tracking-tight text-white">
+        <img src="images/logo.jpg" alt="Farwa Jahangir FJ Brand Logo" class="h-9 w-9 rounded-lg object-cover border border-cyan-500/40" />
+        <span class="font-heading">Farwa <span class="text-[#06B6D4]">Jahangir</span></span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden items-center gap-7 text-sm font-medium text-slate-300 md:flex">
+        <a href="#home" class="transition hover:text-[#06B6D4]">Home</a>
+        <a href="#about" class="transition hover:text-[#06B6D4]">About Me</a>
+        <a href="#skills" class="transition hover:text-[#06B6D4]">My Skills</a>
+        <a href="#work" class="transition hover:text-[#06B6D4]">My Work</a>
+        <a href="#certifications" class="transition hover:text-[#06B6D4]">Certifications</a>
+        <a href="#contact" class="rounded-lg bg-[#06B6D4] px-4 py-2 font-semibold text-slate-950 transition hover:bg-cyan-400">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex items-center justify-center rounded-lg border border-slate-700 p-2 text-slate-200 hover:border-[#06B6D4] hover:text-[#06B6D4] md:hidden">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden border-t border-slate-800 bg-[#0F172A] px-4 pb-4 pt-2 md:hidden">
+      <div class="flex flex-col gap-2 text-sm font-medium text-slate-300">
+        <a href="#home" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-800 hover:text-[#06B6D4]">Home</a>
+        <a href="#about" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-800 hover:text-[#06B6D4]">About Me</a>
+        <a href="#skills" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-800 hover:text-[#06B6D4]">My Skills</a>
+        <a href="#work" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-800 hover:text-[#06B6D4]">My Work</a>
+        <a href="#certifications" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-800 hover:text-[#06B6D4]">Certifications</a>
+        <a href="#contact" class="mobile-nav-link mt-1 rounded-lg bg-[#06B6D4] px-3 py-2 text-center font-semibold text-slate-950">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="mx-auto max-w-6xl px-4 pb-16 pt-12 sm:px-6 md:pb-24 md:pt-20">
+      <div class="grid items-center gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">
+            <span class="h-2 w-2 rounded-full bg-[#06B6D4]"></span>
+            Available for Freelance Projects
+          </div>
+          <h1 class="text-4xl font-bold leading-tight text-white sm:text-5xl">
+            Hi, I'm <span class="text-[#06B6D4]">Farwa Jahangir</span>
+          </h1>
+          <p class="mt-3 text-lg font-medium text-slate-300 sm:text-xl">
+            Software Engineer &bull; Web &amp; Mobile App Developer
+          </p>
+          <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-400">
+            I design and build fast, mobile-friendly websites with HTML, CSS, and JavaScript alongside clean, user-friendly mobile applications tailored to your goals.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="#work" class="inline-flex items-center gap-2 rounded-xl bg-[#06B6D4] px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400 cyan-glow">
+              View My Work
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/60 px-6 py-3 text-sm font-semibold text-white transition hover:border-[#06B6D4] hover:text-[#06B6D4]">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="glass-card mx-auto max-w-md overflow-hidden rounded-2xl p-3 shadow-2xl">
+            <img src="images/intro-post.jpg" alt="Farwa Jahangir Software Engineer introduction card showing web and mobile app skills" class="w-full rounded-xl object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="border-t border-slate-800/80 bg-slate-900/40 py-16 md:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-[#06B6D4]">About Me</p>
+          <h2 class="mt-2 text-3xl font-bold text-white">Engineering Clean, Practical Digital Products</h2>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-12">
+          <div class="glass-card rounded-2xl p-6 sm:p-8 md:col-span-7">
+            <p class="leading-relaxed text-slate-300">
+              I am <strong class="text-white">Farwa Jahangir</strong>, a BS Software Engineering student at <strong class="text-white">Bahauddin Zakariya University (BZU), Multan</strong>, specializing in Web Development and Mobile Application Development.
+            </p>
+            <p class="mt-4 leading-relaxed text-slate-400">
+              My software engineering background helps me plan features carefully, write organized and maintainable code, and test every layout across phones, tablets, and desktops before delivery. Whether you need a responsive business website, a personal brand page, or a mobile app prototype, I focus on clarity and usability.
+            </p>
+          </div>
+
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-6 sm:p-8 md:col-span-5">
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <i data-lucide="graduation-cap" class="mt-0.5 h-5 w-5 shrink-0 text-[#06B6D4]"></i>
+                <div>
+                  <p class="text-sm font-semibold text-white">Education</p>
+                  <p class="text-sm text-slate-400">BS Software Engineering, BZU Multan</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="code-2" class="mt-0.5 h-5 w-5 shrink-0 text-[#06B6D4]"></i>
+                <div>
+                  <p class="text-sm font-semibold text-white">Focus Areas</p>
+                  <p class="text-sm text-slate-400">Web Development &amp; Mobile App Development</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="mail" class="mt-0.5 h-5 w-5 shrink-0 text-[#06B6D4]"></i>
+                <div>
+                  <p class="text-sm font-semibold text-white">Professional Email</p>
+                  <p class="text-sm text-[#06B6D4]">farwaaajhangir@gmail.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. My Skills Section -->
+    <section id="skills" class="py-16 md:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-[#06B6D4]">My Skills</p>
+          <h2 class="mt-2 text-3xl font-bold text-white">Technologies &amp; Tools I Use</h2>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <!-- Web Development -->
+          <div class="glass-card rounded-2xl p-6 transition cyan-glow">
+            <div class="mb-4 inline-flex rounded-xl bg-cyan-500/15 p-3 text-[#06B6D4]">
+              <i data-lucide="globe" class="h-6 w-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white">Web Development</h3>
+            <p class="mt-2 text-sm text-slate-400">Responsive, accessible websites built from scratch with modern standards.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">HTML5</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">CSS3</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">JavaScript (ES6+)</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">WordPress</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Responsive UI</span>
+            </div>
+          </div>
+
+          <!-- Mobile App Development -->
+          <div class="glass-card rounded-2xl p-6 transition cyan-glow">
+            <div class="mb-4 inline-flex rounded-xl bg-cyan-500/15 p-3 text-[#06B6D4]">
+              <i data-lucide="smartphone" class="h-6 w-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white">Mobile App Development</h3>
+            <p class="mt-2 text-sm text-slate-400">Clean mobile interfaces designed for smooth everyday performance.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Android (Kotlin)</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Java &amp; Spring Boot</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Python</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Mobile UI/UX</span>
+            </div>
+          </div>
+
+          <!-- Tools & Branding -->
+          <div class="glass-card rounded-2xl p-6 transition cyan-glow">
+            <div class="mb-4 inline-flex rounded-xl bg-cyan-500/15 p-3 text-[#06B6D4]">
+              <i data-lucide="wrench" class="h-6 w-6"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white">Workflow &amp; Design</h3>
+            <p class="mt-2 text-sm text-slate-400">Version control, brand visuals, and search optimization tools.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Git &amp; GitHub</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">VS Code</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Canva</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">CapCut</span>
+              <span class="rounded-lg bg-slate-800 px-3 py-1 text-xs font-medium text-cyan-300">Search Console</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. My Work Section (At least 3 pieces + interactive filter) -->
+    <section id="work" class="border-t border-slate-800/80 bg-slate-900/40 py-16 md:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-[#06B6D4]">My Work</p>
+            <h2 class="mt-2 text-3xl font-bold text-white">Featured Projects &amp; Brand Pieces</h2>
+          </div>
+
+          <!-- Category Filter Buttons -->
+          <div id="work-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter projects by category">
+            <button type="button" data-filter="all" class="filter-btn rounded-lg bg-[#06B6D4] px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition">All</button>
+            <button type="button" data-filter="web" class="filter-btn rounded-lg border border-slate-700 bg-slate-800/70 px-3.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-[#06B6D4]">Software</button>
+            <button type="button" data-filter="mobile" class="filter-btn rounded-lg border border-slate-700 bg-slate-800/70 px-3.5 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-[#06B6D4]">Mobile</button>
+          </div>
+        </div>
+
+        <div id="project-grid" class="grid gap-6 md:grid-cols-3">
+          <!-- Piece 1: Flight Management System -->
+          <article class="project-card glass-card flex flex-col overflow-hidden rounded-2xl transition cyan-glow" data-category="web">
+            <div class="flex h-52 items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 p-6">
+              <div class="text-center">
+                <i data-lucide="plane" class="mx-auto h-12 w-12 text-[#06B6D4]"></i>
+                <p class="mt-3 font-heading text-sm font-semibold text-white">Booking &bull; Scheduling &bull; Passenger Records</p>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Software Engineering</span>
+              <h3 class="mt-1.5 text-lg font-bold text-white">Flight Management System</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-400">Software system for managing flight schedules, seat reservations, passenger details, and ticket booking workflows.</p>
+              <button type="button" class="view-project-btn mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline" data-title="Flight Management System" data-desc="Developed a structured Flight Management System featuring flight schedule management, passenger registration, seat availability tracking, and booking confirmation.">
+                View Details <i data-lucide="external-link" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Piece 5: ATM Simulator -->
+          <article class="project-card glass-card flex flex-col overflow-hidden rounded-2xl transition cyan-glow" data-category="web">
+            <div class="flex h-52 items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 p-6">
+              <div class="text-center">
+                <i data-lucide="credit-card" class="mx-auto h-12 w-12 text-[#06B6D4]"></i>
+                <p class="mt-3 font-heading text-sm font-semibold text-white">PIN Auth &bull; Transactions &bull; Balance</p>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">OOP &amp; System Logic</span>
+              <h3 class="mt-1.5 text-lg font-bold text-white">ATM Simulator</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-400">Interactive banking simulator supporting PIN verification, balance inquiries, cash deposits, withdrawals, and mini-statements.</p>
+              <button type="button" class="view-project-btn mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline" data-title="ATM Simulator" data-desc="Built an ATM Simulator applying object-oriented programming principles for secure PIN validation, deposit and withdrawal limits, and real-time account balance updates.">
+                View Details <i data-lucide="external-link" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Piece 6: Healthcare Mobile App -->
+          <article class="project-card glass-card flex flex-col overflow-hidden rounded-2xl transition cyan-glow" data-category="mobile">
+            <div class="flex h-52 items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 p-6">
+              <div class="text-center">
+                <i data-lucide="heart-pulse" class="mx-auto h-12 w-12 text-[#06B6D4]"></i>
+                <p class="mt-3 font-heading text-sm font-semibold text-white">Appointments &bull; Profiles &bull; Reminders</p>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Mobile Application</span>
+              <h3 class="mt-1.5 text-lg font-bold text-white">Healthcare Mobile App</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-400">User-friendly mobile application for booking doctor appointments, viewing health records, and managing medication reminders.</p>
+              <button type="button" class="view-project-btn mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline" data-title="Healthcare Mobile App" data-desc="Designed and built a Healthcare Mobile App focused on accessible patient onboarding, doctor appointment scheduling, and daily medication reminders (Android App Development &amp; NAVTTC Android).">
+                View Details <i data-lucide="external-link" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Piece 4: Responsive Web Design Project (University of Michigan) -->
+          <article class="project-card glass-card flex flex-col overflow-hidden rounded-2xl transition cyan-glow" data-category="web">
+            <div class="flex h-52 items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 p-6">
+              <div class="text-center">
+                <i data-lucide="layout-grid" class="mx-auto h-12 w-12 text-[#06B6D4]"></i>
+                <p class="mt-3 font-heading text-sm font-semibold text-white">HTML5 &bull; CSS3 &bull; JavaScript</p>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Web Design (U-Michigan)</span>
+              <h3 class="mt-1.5 text-lg font-bold text-white">Responsive Multi-Page Web Site</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-400">Semantic, mobile-first website built with accessible HTML5, responsive CSS3 grids, and interactive JavaScript navigation.</p>
+              <button type="button" class="view-project-btn mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline" data-title="Responsive Multi-Page Web Site" data-desc="Capstone project for Web Design for Everybody (University of Michigan), featuring semantic HTML5, responsive CSS3 media queries, and accessible interactive controls.">
+                View Details <i data-lucide="external-link" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Piece 5: Java Spring Boot REST API (Board Infinity) -->
+          <article class="project-card glass-card flex flex-col overflow-hidden rounded-2xl transition cyan-glow" data-category="web">
+            <div class="flex h-52 items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 p-6">
+              <div class="text-center">
+                <i data-lucide="server" class="mx-auto h-12 w-12 text-[#06B6D4]"></i>
+                <p class="mt-3 font-heading text-sm font-semibold text-white">Java &bull; Spring Boot &bull; REST API</p>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Backend (Board Infinity)</span>
+              <h3 class="mt-1.5 text-lg font-bold text-white">Spring Boot Task &amp; Order API</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-400">Backend RESTful web service built with Java Spring Boot supporting structured endpoints, validation, and CRUD operations.</p>
+              <button type="button" class="view-project-btn mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline" data-title="Spring Boot Task &amp; Order API" data-desc="Built during the Java Spring Boot Backend Development specialization (Board Infinity), implementing RESTful controllers, service layers, and database-backed CRUD operations.">
+                View Details <i data-lucide="external-link" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Piece 6: Kotlin Android Expense Tracker (EDUCBA & NAVTTC) -->
+          <article class="project-card glass-card flex flex-col overflow-hidden rounded-2xl transition cyan-glow" data-category="mobile">
+            <div class="flex h-52 items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 p-6">
+              <div class="text-center">
+                <i data-lucide="wallet" class="mx-auto h-12 w-12 text-[#06B6D4]"></i>
+                <p class="mt-3 font-heading text-sm font-semibold text-white">Kotlin &bull; Android Studio &bull; UI</p>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Kotlin Android (EDUCBA)</span>
+              <h3 class="mt-1.5 text-lg font-bold text-white">Smart Expense &amp; Note App</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-400">Real-world Android application written in Kotlin for organizing daily notes, categorizing expenses, and tracking budgets.</p>
+              <button type="button" class="view-project-btn mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline" data-title="Smart Expense &amp; Note App" data-desc="Developed with Kotlin in Android Studio as part of Apply Kotlin to Build Real-World Android Apps (EDUCBA) and NAVTTC Android training.">
+                View Details <i data-lucide="external-link" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Piece 7: Python Automation & Data Toolkit (Microsoft) -->
+          <article class="project-card glass-card flex flex-col overflow-hidden rounded-2xl transition cyan-glow" data-category="web">
+            <div class="flex h-52 items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 p-6">
+              <div class="text-center">
+                <i data-lucide="terminal" class="mx-auto h-12 w-12 text-[#06B6D4]"></i>
+                <p class="mt-3 font-heading text-sm font-semibold text-white">Python &bull; Scripting &bull; Data</p>
+              </div>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Python (Microsoft)</span>
+              <h3 class="mt-1.5 text-lg font-bold text-white">Python Data &amp; File Toolkit</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-400">Modular Python scripts for parsing structured CSV/text data, automating repetitive file tasks, and generating clean summaries.</p>
+              <button type="button" class="view-project-btn mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline" data-title="Python Data &amp; File Toolkit" data-desc="Created while completing Python Programming Fundamentals (Microsoft), applying functions, file I/O, data structures, and error handling.">
+                View Details <i data-lucide="external-link" class="h-4 w-4"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4b. Certifications Section -->
+    <section id="certifications" class="border-t border-slate-800/80 py-16 md:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-[#06B6D4]">Certifications</p>
+          <h2 class="mt-2 text-3xl font-bold text-white">Verified Coursera Specializations &amp; Courses</h2>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-6 transition cyan-glow">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">University of Michigan &bull; Aug 2026</span>
+              <h3 class="mt-2 text-base font-bold text-white">Web Design for Everybody: Basics of Web Development &amp; Coding</h3>
+            </div>
+            <a href="https://coursera.org/share/701c0b667656ee601cee4dcf6efb6c7a" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline">
+              Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-6 transition cyan-glow">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Board Infinity &bull; Aug 2026</span>
+              <h3 class="mt-2 text-base font-bold text-white">Java Spring Boot Backend Development</h3>
+            </div>
+            <a href="https://coursera.org/share/5369a71b305058d0b9fb3ceb2934ecb8" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline">
+              Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-6 transition cyan-glow">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">EDUCBA &bull; Jul 2026</span>
+              <h3 class="mt-2 text-base font-bold text-white">Apply Kotlin to Build Real-World Android Apps</h3>
+            </div>
+            <a href="https://coursera.org/share/50fb13a1353310cfedb58bf7118fa711" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline">
+              Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-6 transition cyan-glow">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Vanderbilt University &bull; Jul 2026</span>
+              <h3 class="mt-2 text-base font-bold text-white">Android App Development</h3>
+            </div>
+            <a href="https://coursera.org/share/be15e4d6b7bdc8422ee7de4b2fa8ef8f" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline">
+              Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-6 transition cyan-glow">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">Microsoft &bull; Jun 2026</span>
+              <h3 class="mt-2 text-base font-bold text-white">Python Programming Fundamentals</h3>
+            </div>
+            <a href="https://coursera.org/share/ff4f20bb0cb2fbf054f1ddfba3d299a4" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline">
+              Verify Certificate <i data-lucide="external-link" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <div class="glass-card flex flex-col justify-between rounded-2xl p-6 transition cyan-glow">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-[#06B6D4]">NAVTTC (PMYSDP) &bull; Jun 2026</span>
+              <h3 class="mt-2 text-base font-bold text-white">Mobile Application Development Android</h3>
+              <p class="mt-2 text-xs text-slate-400">Grade A &bull; Skillcastle Multan Campus (Batch III)</p>
+            </div>
+            <button type="button" id="view-navttc-btn" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#06B6D4] hover:underline">
+              View Certificate <i data-lucide="eye" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section with JS Form Validation -->
+    <section id="contact" class="py-16 md:py-20">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="mb-10 text-center">
+          <p class="text-xs font-semibold uppercase tracking-widest text-[#06B6D4]">Contact</p>
+          <h2 class="mt-2 text-3xl font-bold text-white">Let's Build Something Together</h2>
+          <p class="mt-2 text-sm text-slate-400">
+            Reach out directly at <strong class="text-[#06B6D4]">farwaaajhangir@gmail.com</strong> or send a message below.
+          </p>
+          <button id="copy-email-btn" type="button" class="mt-3 inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800/70 px-3.5 py-1.5 text-xs font-medium text-slate-200 transition hover:border-[#06B6D4] hover:text-[#06B6D4]">
+            <i data-lucide="copy" class="h-3.5 w-3.5"></i>
+            <span id="copy-email-text">Copy Email Address</span>
+          </button>
+        </div>
+
+        <form id="contact-form" novalidate class="glass-card rounded-2xl p-6 sm:p-8">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="name" class="mb-1.5 block text-sm font-medium text-slate-200">Your Name</label>
+              <input id="name" name="name" type="text" placeholder="e.g., Ayesha Khan" class="w-full rounded-xl border border-slate-700 bg-slate-900/80 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-[#06B6D4] focus:outline-none" />
+              <p id="name-error" class="mt-1 hidden text-xs text-rose-400"></p>
+            </div>
+
+            <div>
+              <label for="email" class="mb-1.5 block text-sm font-medium text-slate-200">Your Email</label>
+              <input id="email" name="email" type="email" placeholder="e.g., client@example.com" class="w-full rounded-xl border border-slate-700 bg-slate-900/80 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-[#06B6D4] focus:outline-none" />
+              <p id="email-error" class="mt-1 hidden text-xs text-rose-400"></p>
+            </div>
+          </div>
+
+          <div class="mt-5">
+            <label for="subject" class="mb-1.5 block text-sm font-medium text-slate-200">Project Type</label>
+            <select id="subject" name="subject" class="w-full rounded-xl border border-slate-700 bg-slate-900/80 px-4 py-2.5 text-sm text-white focus:border-[#06B6D4] focus:outline-none">
+              <option value="">Select a service...</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Mobile App Development">Mobile App Development</option>
+              <option value="WordPress Blog">WordPress Blog</option>
+              <option value="Other Inquiry">Other Inquiry</option>
+            </select>
+            <p id="subject-error" class="mt-1 hidden text-xs text-rose-400"></p>
+          </div>
+
+          <div class="mt-5">
+            <label for="message" class="mb-1.5 block text-sm font-medium text-slate-200">Project Details</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your website or mobile app idea..." class="w-full rounded-xl border border-slate-700 bg-slate-900/80 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-[#06B6D4] focus:outline-none"></textarea>
+            <p id="message-error" class="mt-1 hidden text-xs text-rose-400"></p>
+          </div>
+
+          <div id="form-status" class="mt-5 hidden rounded-xl border px-4 py-3 text-sm" role="status"></div>
+
+          <button type="submit" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#06B6D4] px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400 sm:w-auto">
+            Send Message
+            <i data-lucide="send" class="h-4 w-4"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+    <p>&copy; 2026 Farwa Jahangir &bull; Software Engineer &bull; farwaaajhangir@gmail.com</p>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="glass-card w-full max-w-md rounded-2xl p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <h3 id="modal-title" class="text-xl font-bold text-white"></h3>
+        <button id="close-modal-btn" type="button" aria-label="Close modal" class="rounded-lg p-1 text-slate-400 hover:bg-slate-800 hover:text-white">
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+      <img id="modal-img" src="images/navttc-certificate.jpg" alt="NAVTTC Mobile Application Development Android Certificate" class="mt-4 hidden w-full rounded-xl border border-slate-700 object-contain" />
+      <p id="modal-desc" class="mt-3 text-sm leading-relaxed text-slate-300"></p>
+      <button id="modal-ok-btn" type="button" class="mt-6 w-full rounded-xl bg-[#06B6D4] py-2.5 text-sm font-semibold text-slate-950 hover:bg-cyan-400">Close</button>
+    </div>
+  </div>
+
+  <!-- JavaScript: Mobile Menu, Project Filtering, Modal, Copy Email & Form Validation -->
+  <script src="script.js"></script>
+</body>
+</html>
